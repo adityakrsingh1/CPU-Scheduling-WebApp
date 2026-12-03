@@ -1,12 +1,13 @@
 # Core FastAPI dependencies
-fastapi==0.109.0
+fastapi==0.115.8
 uvicorn[standard]==0.27.0
-pydantic==2.5.3
+pydantic==2.10.6
+pydantic-settings==2.7.1
 
 # Database dependencies
 sqlalchemy==2.0.25
 pymysql==1.1.0  # MySQL support (optional)
-asyncpg==0.29.0  # PostgreSQL support (optional)
+asyncpg==0.30.0  # PostgreSQL support (optional)
 
 # Authentication
 python-jose[cryptography]==3.3.0
@@ -19,6 +20,6 @@ python-multipart==0.0.6
 python-dotenv==1.0.0
 
 # For testing (optional)
-pytest==7.4.4
-pytest-asyncio==0.23.3
+pytest==8.3.5
+pytest-asyncio==0.25.3
 httpx==0.26.0
