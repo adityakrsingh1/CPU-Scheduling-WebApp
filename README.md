@@ -12,6 +12,8 @@ python -m pip install -r requirements.txt
 python server.py
 ```
 
+The pinned backend dependencies support Python 3.13 on Windows and install from prebuilt wheels.
+
 Open <http://127.0.0.1:8000/> to sign up or log in; the login screen is the app homepage. Signed-in users continue to the profile picker, and signed-out visits to `index.html` return to login. The login page includes the shared CPU chip logo, dark theme and accessibility controls, and a **Try the Demo Simulator** link for guest access. Demo mode opens the simulator without an account. C and C++ files require `gcc` and `g++` respectively to be installed and available on `PATH`. Python files use the Python interpreter that runs the backend.
 
 ### Database and account setup
